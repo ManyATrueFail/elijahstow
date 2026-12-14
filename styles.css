@@ -22,7 +22,7 @@ button { color: inherit; font: inherit; }
 .site-header { position: relative; z-index: 10; width: 100%; background: var(--paper); border-bottom: 1px solid var(--line); }
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; }
 .logo { font-size: 1rem; font-weight: 900; letter-spacing: -.04em; }
-.logo span { display: inline-block; width: 9px; height: 9px; margin-left: 5px; border-radius: 50%; background: var(--coral); }
+.logo span { display: inline-block; width: 9px; height: 9px; margin: 0 5px; border-radius: 50%; background: var(--coral); }
 .nav-links { display: flex; gap: 32px; align-items: center; font-size: .8rem; font-weight: 800; }
 .nav-links a { transition: opacity .2s; }
 .nav-links a:hover { opacity: .55; }
