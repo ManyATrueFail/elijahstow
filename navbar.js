@@ -31,4 +31,28 @@ async function loadNavbar() {
     console.warn('Navbar import failed. Use a local server or GitHub Pages to enable HTML partial imports.', error);
   }
 }
+
+async function loadFooter() {
+  let mount = document.querySelector('[data-footer]');
+  const oldFooter = document.querySelector('footer');
+
+  if (!mount && oldFooter) {
+    mount = document.createElement('div');
+    oldFooter.before(mount);
+  }
+  if (!mount) return;
+
+  try {
+    const response = await fetch('footer.html');
+    if (!response.ok) throw new Error(`Footer request failed: ${response.status}`);
+    if (oldFooter) oldFooter.remove();
+    mount.outerHTML = await response.text();
+    const year = document.querySelector('#year');
+    if (year) year.textContent = new Date().getFullYear();
+  } catch (error) {
+    console.warn('Footer import failed. Use a local server or GitHub Pages to enable HTML partial imports.', error);
+  }
+}
+
 loadNavbar();
+loadFooter();

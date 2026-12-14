@@ -1,0 +1,44 @@
+:root {
+  --ink: #dce9e5;
+  --muted: #829995;
+  --paper: #0b1113;
+  --cream: #101a1c;
+  --acid: #69b7ff;
+  --coral: #ff8066;
+  --cyan: #ffb347;
+  --line: rgba(220, 233, 229, .16);
+  --display: "Arial Black", "Avenir Next", Avenir, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--body); line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; font: inherit; }
+.wrap { width: min(1200px, calc(100% - 48px)); margin: 0 auto; }
+
+.site-header { position: relative; z-index: 10; width: 100%; background: var(--paper); border-bottom: 1px solid var(--line); }
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; }
+.logo { font-size: 1rem; font-weight: 900; letter-spacing: -.04em; }
+.logo span { display: inline-block; width: 9px; height: 9px; margin-left: 5px; border-radius: 50%; background: var(--coral); }
+.nav-links { display: flex; gap: 32px; align-items: center; font-size: .8rem; font-weight: 800; }
+.nav-links a { transition: opacity .2s; }
+.nav-links a:hover { opacity: .55; }
+.nav-cta { padding: 11px 16px; border: 1px solid var(--ink); border-radius: 999px; }
+.menu { display: none; border: 0; background: none; cursor: pointer; font-weight: 800; font-size: .8rem; }
+
+footer { display: flex; justify-content: space-between; padding: 23px 0; color: var(--muted); font: 700 .68rem var(--mono); text-transform: uppercase; }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+@media (max-width: 720px) {
+  .wrap { width: min(100% - 32px, 1200px); }
+  .nav { padding: 20px 0; }
+  .menu { display: block; }
+  .nav-links { position: absolute; display: none; top: 68px; right: 16px; left: 16px; padding: 20px; flex-direction: column; align-items: flex-start; background: var(--paper); box-shadow: 0 12px 30px rgba(16, 39, 43, .12); }
+  .nav-links.open { display: flex; }
+  footer { display: block; }
+  footer p { margin-bottom: 8px; }
+}

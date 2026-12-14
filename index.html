@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Elijah Stow is a software engineer building reliable products, developer tools, and thoughtful digital systems." />
-  <title>Elijah Stow — Software Engineer</title>
+  <meta name="description" content="Elijah Stow is a Mechanical Engineering Student" />
+  <title>Elijah Stow — Mechanical Engineering Student</title>
   <style>
     :root { --ink:#dce9e5; --muted:#829995; --paper:#0b1113; --cream:#101a1c; --acid:#b9f227; --coral:#ff8066; --cyan:#6ee7d2; --line:rgba(220,233,229,.16); --display:"Arial Black","Avenir Next",Avenir,sans-serif; --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace; --body:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
     *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--body);line-height:1.5} a{color:inherit;text-decoration:none} button{color:inherit;font:inherit}.wrap{width:min(1200px,calc(100% - 48px));margin:0 auto}.eyebrow{margin:0 0 20px;color:var(--muted);font-size:.73rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.site-header{position:absolute;z-index:10;top:0;width:100%}.nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0}.logo{font-size:1rem;font-weight:900;letter-spacing:-.04em}.logo span{display:inline-block;width:9px;height:9px;margin-left:5px;border-radius:50%;background:var(--coral)}.nav-links{display:flex;gap:32px;align-items:center;font-size:.8rem;font-weight:800}.nav-links a{transition:opacity .2s}.nav-links a:hover{opacity:.55}.nav-cta{padding:11px 16px;border:1px solid var(--ink);border-radius:999px}.menu{display:none;border:0;background:none;cursor:pointer;font-weight:800;font-size:.8rem}
@@ -15,11 +15,29 @@
   <style>
     /* Amber + electric blue engineering palette */
     :root { --acid:#69b7ff; --cyan:#ffb347; }
+    .hero-grid { grid-template-columns:1fr; text-align:center; }
+    .hero h1 { margin-left:auto; margin-right:auto; }
+    .hero-intro { margin-left:auto; margin-right:auto; }
+    .scroll-note { justify-content:center; }
+    .hero { min-height:0; display:block; padding:0; background:var(--paper); background-image:none; }
+    .hero:before { content:""; display:block; width:100%; aspect-ratio:1590 / 388; background-image:linear-gradient(rgba(11,17,19,.12),rgba(11,17,19,.32)),url("Images/Banner.png"); background-size:cover; background-position:center; background-repeat:no-repeat; }
+    .hero:after { content:none; }
+    .hero-grid { grid-template-columns:1fr; padding-top:92px; padding-bottom:104px; text-align:center; }
+    .hero h1 { max-width:760px; margin-left:auto; margin-right:auto; margin-bottom:26px; font-size:clamp(4rem,8vw,7.5rem); }
+    .hero-intro { margin-left:auto; margin-right:auto; }
+    .scroll-note { justify-content:center; margin-top:38px; }
+    @media(max-width:720px) {
+      .hero-grid { grid-template-columns:1fr; padding-top:64px; padding-bottom:78px; }
+      .hero h1 { font-size:clamp(3.6rem,17vw,6rem); }
+      .hero-intro { margin-top:36px; }
+    }
+    @media(max-width:720px) { .hero-grid { text-align:center; } }
   </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
   <script src="navbar.js" defer></script>
 <body>
-  <header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="index.html">ES<span aria-hidden="true"></span> / SYSTEMS</a><button class="menu" aria-expanded="false" aria-controls="nav-links">Menu +</button><div class="nav-links" id="nav-links"><a href="projects.html">Projects</a><a href="education.html">Education</a><a href="#about">Stack / about</a><a class="nav-cta" href="#contact">Initialize ↗</a></div></nav></header>
+  <div data-navbar></div>
   <main id="top">
     <section class="hero"><div class="hero-grid wrap"><div><p class="eyebrow">Software engineer / systems thinker</p><h1 class="reveal">Build<br />with intent.</h1><div class="scroll-note">Scroll to inspect</div></div><div class="hero-intro reveal"><strong>&gt; Hello, Elijah here.</strong>I design and ship reliable software — from product interfaces to the infrastructure underneath them.</div></div></section>
     <section class="section" id="work"><div class="wrap"><div class="section-head reveal"><h2>Selected<br />builds</h2><p>Mechanical systems, engineering tools, and product surfaces designed to move from first sketch to working prototype.</p></div><div class="work-list">
@@ -28,9 +46,9 @@
       <article class="project reveal"><div class="project-art art-three" aria-label="Abstract mechanical engineering artwork"><span class="art-label">03 / Thermal system</span><i class="shape shape-a"></i><i class="shape shape-b"></i><i class="shape shape-c"></i></div><div class="project-info"><div class="project-number">2023 — 2024</div><h3>Heat<br />Exchange</h3><p>A serviceable thermal management concept optimized for airflow, packaging, and maintenance.</p><div class="tags"><span class="tag">Thermodynamics</span><span class="tag">CFD</span><span class="tag">Design review</span></div></div></article>
     </div></div></section>
     <section class="section about" id="about"><div class="wrap"><div class="section-head reveal"><h2>Engineering<br />profile</h2><p>Based in the Pacific Northwest.<br />Working everywhere.</p></div><div class="about-grid"><p class="about-copy reveal">I’m a mechanical engineer who cares about the <em>whole system</em> — the load path, the interface a person touches, and the team that has to build and maintain it six months later.</p><div class="services reveal"><div class="service"><b>01 — Mechanical design</b><span>CAD / GD&amp;T / DFM</span></div><div class="service"><b>02 — Analysis &amp; validation</b><span>FEA / CFD / testing</span></div><div class="service"><b>03 — Mechatronics</b><span>Sensors / controls / automation</span></div><div class="service"><b>04 — Technical direction</b><span>Plan → prototype → ship</span></div></div></div></div></section>
-    <section class="section contact" id="contact"><div class="wrap reveal"><p class="eyebrow">Ready when you are.</p><h2>Let’s ship<br />something useful.</h2><div class="contact-row"><a class="contact-link" href="mailto:hello@elijahstow.com">hello@elijahstow.com ↗</a><div class="contact-meta"><a href="https://github.com" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
+    <section class="section contact" id="contact"><div class="wrap reveal"><p class="eyebrow">Ready when you are.</p><h2>Let’s ship<br />something useful.</h2><div class="contact-row"><a class="contact-link" href="mailto:elijahstow4@gmail.com">elijahstow4@gmail.com ↗</a><div class="contact-meta"><a href="https://www.linkedin.com/in/elijah-stow/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
   </main>
-  <footer class="wrap"><p>© <span id="year">2025</span> Elijah Stow</p><p>Designing with intention</p></footer>
-  <script>const menu=document.querySelector('.menu'),links=document.querySelector('#nav-links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.textContent=open?'Close ×':'Menu +'});links.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu +'}));document.querySelector('#year').textContent=new Date().getFullYear();const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));</script>
+  <div data-footer></div>
+  <script>const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));</script>
 </body>
 </html>
